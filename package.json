@@ -1,0 +1,32 @@
+{
+  "name": "marcenaria-inteligente-server-api",
+  "version": "1.0.0",
+  "description": "API do Marcenaria Inteligente — interpreta projetos com IA e retorna lista de peças estruturada.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "marcenaria",
+    "ia",
+    "corte",
+    "orcamento"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "joi": "^18.0.2",
+    "multer": "^2.0.0",
+    "winston": "^3.18.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
